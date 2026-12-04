@@ -18,7 +18,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
   - [AI, Agents & Memory](#ai-agents--memory) (11)
   - [Media & 3D](#media--3d) (6)
-  - [Finance & Crypto](#finance--crypto) (2)
+  - [Finance & Crypto](#finance--crypto) (3)
   - [Other](#other) (6)
 - [Clients](#clients)
 - [SDKs](#sdks)
@@ -163,6 +163,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Equibles](https://github.com/daniel3303/Equibles) | Self-hosted financial data MCP server for US companies: SEC filings with full-text search, XBRL financial statements, 13F holdings, insider and congressional trades, short interest and FRED macro series. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" alt="C#" title="C#"> | 🟢 0d | 250 |
 | [Tapetide](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | Indian stock market (NSE and BSE) data for about 8,200 stocks through 55 tools: live quotes, financials, technicals, a 326-ratio fundamental screener and a technical screener, analyst ratings, shareholding, FII/DII flows, option chains and IV, parsed filings, IPOs, and portfolio and watchlist tracking. Runs locally over stdio or as a hosted Streamable HTTP endpoint with OAuth 2.1. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 4d | 153 |
+| [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp) | Crypto market data from CoinPaprika: prices and tickers for 12,000+ coins, exchanges and markets, historical OHLCV, coin search and price conversion. Runs locally over stdio or as a hosted Streamable HTTP endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
 
 ### Other
 
