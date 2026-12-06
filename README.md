@@ -99,6 +99,7 @@ Standout community servers by traction and activity.
 | [Arcmira: YouTube Transcript Search](https://github.com/arcmira/mcp) | Searches indexed YouTube transcripts for timestamped quotes, speaker appearances, sponsors, and recommendations. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 4d | 33 |
 | [You.com](https://github.com/youdotcom-oss/mcp) | Hosted web search MCP that works without an API key, about 100 searches a day. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 10d | 29 |
 | [Agent360 Browser MCP](https://github.com/Agent360dk/browser-mcp) | Drives your signed-in Chrome through an extension, up to 20 agents at once in their own tab groups, and pauses to ask you on screen for a 2FA code, a CAPTCHA or a decision. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
+| [GMapsScraper MCP](https://github.com/gmapsscraper/gmapsscraper-mcp) | Extract Google Maps business leads (names, phones, emails, ratings) for any MCP client. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
 
 ### Productivity, Docs & Knowledge
 
