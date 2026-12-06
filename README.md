@@ -129,6 +129,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Coupang MCP](https://github.com/uju777/coupang-mcp) | Korean e-commerce (Coupang) product search with Rocket Delivery filtering. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 7mo | 18 |
 | [Frihet](https://github.com/Frihet-io/frihet-mcp) | AI-native business management with 31 tools for invoicing, expenses, clients, products, quotes, and tax compliance (VeriFactu). Multi-currency, OCR, and Stripe Connect. Supports stdio and remote Streamable HTTP with OAuth 2.0. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 13 |
+| [Elsinore TikTok Shop Alerts](https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts) | Read-only monitoring of US TikTok Shop competitor stores: timestamped price changes, promo-badge swaps, new listings and delistings, each linked to its TikTok Shop source. Runs locally over stdio (zero dependencies) or as a hosted Streamable HTTP endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
 
 ### AI, Agents & Memory
 
