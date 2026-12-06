@@ -16,7 +16,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
   - [Communication & Social](#communication--social) (7)
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
-  - [AI, Agents & Memory](#ai-agents--memory) (11)
+  - [AI, Agents & Memory](#ai-agents--memory) (12)
   - [Media & 3D](#media--3d) (6)
   - [Finance & Crypto](#finance--crypto) (4)
   - [Other](#other) (6)
@@ -145,6 +145,7 @@ Standout community servers by traction and activity.
 | [Selvedge](https://github.com/masondelan/selvedge) | Local stdio MCP server and CLI for saving coding decisions, reasons, and rejected approaches in SQLite and retrieving them across sessions. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 1d | 28 |
 | [WritBase](https://github.com/Writbase/writbase) | MCP-native task management for AI agent fleets with multi-agent permissions, delegation safety, and full provenance. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 8mo | 12 |
 | [Model Salt](https://github.com/modelsalt/model-salt) | Adds outside randomness to creative requests, so one prompt gives a different answer each time it runs. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 13d | 10 |
+| [AntiGravity Features](https://github.com/WiseYaroslav28/antigravity-features-v2) | Local stdio MCP server and UX toolkit for Google Antigravity 2.0: 4-layer conversation memory (SQLite FTS5+ BM25+, relation graph, optional offline ONNX), zero-output-token BYOK gemini-decision-1 scoring, 12-language UI, and Context X-Ray monitor (10 MCP tools, MIT). | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 76 |
 
 ### Media & 3D
 
