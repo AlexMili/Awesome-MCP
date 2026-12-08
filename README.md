@@ -72,6 +72,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [PostgreSQL](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) ✅ | Read-only database access with schema inspection. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 92.6k |
 | [Sqlite](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) ✅ | Database interaction and business intelligence capabilities. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 92.6k |
+| [Seal GxP](https://github.com/opvia/seal-gxp-mcp) | Official read-only FDA, EU EudraGMDP, UK MHRA & GxP regulatory intelligence MCP server (36 tools: Form 483s, QMSR, Warning Letters, CRLs, EU/UK GMP NCRs, Orange/Purple Book, 510(k), PMA, recalls). Hosted Streamable HTTP at https://seal.run/api/mcp (no auth) or local stdio. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
 
 ### Cloud, DevOps & Monitoring
 
