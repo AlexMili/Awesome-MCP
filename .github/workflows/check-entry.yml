@@ -9,7 +9,7 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
+  pull-requests: write
 
 jobs:
   check-entry:
@@ -32,4 +32,45 @@ jobs:
         run: gh pr diff "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" > "$RUNNER_TEMP/pr.diff"
 
       - name: Check entry form
-        run: python3 scripts/check_entry.py --diff "$RUNNER_TEMP/pr.diff" --readme README.md
+        id: check
+        run: |
+          set +e
+          python3 scripts/check_entry.py --diff "$RUNNER_TEMP/pr.diff" --readme README.md > "$RUNNER_TEMP/report.txt" 2>&1
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/report.txt"
+
+      # The report is only text produced by the base-branch checker. It is
+      # indented into a code block, never interpreted, so PR content in it
+      # cannot inject markdown or commands.
+      - name: Post or update the report comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          CODE: ${{ steps.check.outputs.code }}
+        run: |
+          marker='<!-- check-entry-report -->'
+          if [ "$CODE" = "0" ]; then
+            head="All checks passed. Thanks!"
+          else
+            head="The automated form check found problems. Fix them and push again, the check re-runs on every push."
+          fi
+          {
+            echo "$marker"
+            echo "$head"
+            echo
+            sed 's/^/    /' "$RUNNER_TEMP/report.txt"
+          } > "$RUNNER_TEMP/comment.md"
+
+          id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" \
+            --jq "[.[] | select(.body | startswith(\"$marker\"))] | first | .id // empty")
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$RUNNER_TEMP/comment.md" > /dev/null
+          elif [ "$CODE" != "0" ]; then
+            gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
+          fi
+
+      - name: Fail if the check failed
+        if: steps.check.outputs.code != '0'
+        env:
+          CODE: ${{ steps.check.outputs.code }}
+        run: exit "$CODE"
