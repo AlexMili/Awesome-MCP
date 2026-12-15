@@ -131,6 +131,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Coupang MCP](https://github.com/uju777/coupang-mcp) | Korean e-commerce (Coupang) product search with Rocket Delivery filtering. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 19 |
 | [Frihet](https://github.com/Frihet-io/frihet-mcp) | AI-native business management with 31 tools for invoicing, expenses, clients, products, quotes, and tax compliance (VeriFactu). Multi-currency, OCR, and Stripe Connect. Supports stdio and remote Streamable HTTP with OAuth 2.0. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 15 |
+| [Forth Ecommerce MCPs](https://github.com/Reits0/forth-agent-skills) | Remote Streamable HTTP MCP servers and Agent Skills for Shopify inventory forecasting ([Forthcast](https://www.forthcast.io/)), returns ([ForthRoute](https://forthroute.io/)), 3PL matching ([ForthMatch](https://forthmatch.io/)), and supplier checks ([ForthSource](https://forthsource.io/)). | Remote | 🟢 Active | - |
 
 ### AI, Agents & Memory
 
