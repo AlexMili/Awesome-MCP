@@ -87,6 +87,7 @@ Standout community servers by traction and activity.
 | [Raygun](https://github.com/MindscapeHQ/mcp-server-raygun) | Interact with your crash reporting and real using monitoring data on your Raygun account. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 3mo | 31 |
 
 ### Web, Search & Browser
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background.
 
 | Server | Description | Lang | Activity | ⭐ |
 |---|---|---|:--:|--:|
