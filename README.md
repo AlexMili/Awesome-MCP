@@ -16,7 +16,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
   - [Communication & Social](#communication--social) (9)
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
-  - [AI, Agents & Memory](#ai-agents--memory) (13)
+  - [AI, Agents & Memory](#ai-agents--memory) (14)
   - [Media & 3D](#media--3d) (6)
   - [Finance & Crypto](#finance--crypto) (5)
   - [Other](#other) (7)
@@ -150,6 +150,7 @@ Standout community servers by traction and activity.
 | [WritBase](https://github.com/Writbase/writbase) | MCP-native task management for AI agent fleets with multi-agent permissions, delegation safety, and full provenance. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 8mo | 12 |
 | [Model Salt](https://github.com/modelsalt/model-salt) | Adds outside randomness to creative requests, so one prompt gives a different answer each time it runs. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 3w | 10 |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | Self-hosted MCP memory server for coding agents that links lessons to the functions and files they name and flags them when that code changes, with a code index, document search and run history on the same server. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 0 |
+| [Agent Reliability Skills](https://github.com/trustabl/agent-reliability-skills) | Reads a repository's dependency manifests, finds the agent SDKs it uses, and generates a repository-specific pre-coding SKILL.md so a coding agent applies the reliability rules for those SDKs while it writes code. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
 
 ### Media & 3D
 
@@ -245,4 +246,5 @@ Tooling that helps you **build, test, secure, deploy or manage** MCP servers.
 | [MCP Trust Kit](https://github.com/aak204/MCP-Trust-Kit) | Deterministic CI scanner and surface-risk scoring for MCP servers. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 21 |
 | [Sunglasses](https://github.com/sunglasses-dev/sunglasses) | Local scanner for AI agents that pins a SHA-256 of every MCP tool descriptor to flag changed tool descriptions, and checks text and files for prompt injection and credential leaks with 1,554 patterns. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 11 |
 | [mcpbr](https://github.com/greynewell/mcpbr) | Benchmark runner for evaluating MCP server performance and agentic capabilities. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 7mo | 11 |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic local scanner for MCP server and agent code that flags vague tool descriptions, untyped parameters, missing retry and timeout handling, absent guardrails and over-broad tool grants, then applies the suggested fix as a targeted edit, with human, JSON and SARIF output. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="18" alt="Go" title="Go"> | 🟢 0d | 0 |
 
