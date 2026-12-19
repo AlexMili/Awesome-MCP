@@ -9,13 +9,13 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
 ## Contents
 
 - [Servers](#servers)
-  - [Dev, Code & Git](#dev-code--git) (18)
+  - [Dev, Code & Git](#dev-code--git) (19)
   - [Databases & Data](#databases--data) (2)
-  - [Cloud, DevOps & Monitoring](#cloud-devops--monitoring) (7)
-  - [Web, Search & Browser](#web-search--browser) (11)
-  - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
-  - [Communication & Social](#communication--social) (9)
-  - [Commerce, Ads & Business](#commerce-ads--business) (2)
+  - [Cloud, DevOps & Monitoring](#cloud-devops--monitoring) (8)
+  - [Web, Search & Browser](#web-search--browser) (12)
+  - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (11)
+  - [Communication & Social](#communication--social) (12)
+  - [Commerce, Ads & Business](#commerce-ads--business) (7)
   - [AI, Agents & Memory](#ai-agents--memory) (13)
   - [Media & 3D](#media--3d) (6)
   - [Finance & Crypto](#finance--crypto) (5)
@@ -66,6 +66,7 @@ Standout community servers by traction and activity.
 | [Bestax](https://github.com/allxsmith/bestax/tree/main/bestax-mcp) | Gives coding agents the props, examples, CSS variables and Agent Skills for the Bestax React component library (Bulma v1), served offline from a bundled index. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 15 |
 | [preflight](https://github.com/preflight-dev/preflight) | 24-tool MCP server for Claude Code that scores prompts before execution, catches ambiguity, tracks correction patterns, and estimates token cost — reduces wasted tokens from vague prompts. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 8mo | 14 |
 | [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) | Semantic code search for coding agents over a local repository, with tree-sitter AST chunking, incremental re-indexing and local or cloud embeddings, served to MCP clients as a search tool over stdio. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 0 |
+| [RealUserQA](https://github.com/IRL-MCPs/real-user-qa-mcp) | Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video Hosted at realuserqa.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### Databases & Data
 
@@ -85,6 +86,7 @@ Standout community servers by traction and activity.
 | [stackql](https://github.com/stackql/stackql) | SQL for cloud APIs. Query AWS, GCP, Azure and dozens of other providers with SQL. Includes an MCP server for agent access. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="18" alt="Go" title="Go"> | 🟢 1d | 1.2k |
 | [ZenML](https://github.com/zenml-io/mcp-zenml) | Chat with your MLOps and LLMOps pipelines using the official ZenML MCP server. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 4d | 49 |
 | [Raygun](https://github.com/MindscapeHQ/mcp-server-raygun) | Interact with your crash reporting and real using monitoring data on your Raygun account. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 3mo | 31 |
+| [StayedLive](https://github.com/IRL-MCPs/stayed-live-mcp) | 24/7 website, competitor change, restock, and backlink takedown monitor Hosted at stayedlive.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### Web, Search & Browser
 
@@ -101,6 +103,7 @@ Standout community servers by traction and activity.
 | [Arcmira: YouTube Transcript Search](https://github.com/arcmira/mcp) | Searches indexed YouTube transcripts for timestamped quotes, speaker appearances, sponsors, and recommendations. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 3d | 33 |
 | [You.com](https://github.com/youdotcom-oss/mcp) | Hosted web search MCP that works without an API key, about 100 searches a day. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 29 |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background. | | | |
+| [OverseasSalary](https://github.com/IRL-MCPs/overseas-salary-mcp) | Global 2026 offshore salary benchmark estimates and hiring plans Hosted at overseassalary.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### Productivity, Docs & Knowledge
 
@@ -112,6 +115,11 @@ Standout community servers by traction and activity.
 | [anymd](https://github.com/SylphxAI/anymd) | Converts PDF, DOCX, PPTX, XLSX/CSV, EPUB, HTML/URLs, images and audio/video to clean Markdown for agents, with read, search and inspect tools; local, no API key. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="18" alt="Rust" title="Rust"></picture> | 🟢 2w | 1.1k |
 | [Taskade MCP](https://github.com/taskade/mcp) ✅ | Official Taskade MCP server with 50+ tools for managing workspaces, projects, tasks, custom AI agents, knowledge bases, and workflow automations. Includes OpenAPI-to-MCP codegen. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 2d | 174 |
 | [open-mcp-apps](https://github.com/2nd1st/open-mcp-apps) | MCP Apps engine where the AI builds interactive UI apps — todo boards, habit trackers, dashboards — that persist across conversations, backed by data collections. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 8w | 40 |
+| [BookWithHuman](https://github.com/IRL-MCPs/book-with-human-mcp) | Real human assistants call venues that do not offer online booking and lock in your slot Hosted at bookwithhuman.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [GetRealQuotes](https://github.com/IRL-MCPs/get-real-quotes-mcp) | Real human operators call local vendors and return 3 itemized quotes Hosted at getrealquotes.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [HumanCancel](https://github.com/IRL-MCPs/human-cancel-mcp) | Real human advocates sit on hold to cancel subscriptions and negotiate lower bills Hosted at humancancel.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [PortalFiler](https://github.com/IRL-MCPs/file-it-mcp) | Submit legacy web forms and business or civic portals with verified confirmation proof Hosted at portalfiler.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [ShareMyReport](https://github.com/IRL-MCPs/share-my-report-mcp) | Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages Hosted at sharemyreport.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### Communication & Social
 
@@ -126,6 +134,9 @@ Standout community servers by traction and activity.
 | [Telegram Archive](https://github.com/GeiserX/telegram-archive-mcp) | Searches messages, browses chats and reads archived Telegram history from a Telegram-Archive instance, over stdio or HTTP. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="18" alt="Go" title="Go"> | 🟢 0d | 17 |
 | [SocialRouter](https://github.com/socialrouter/mcp) | Unified API to fetch social media data across LinkedIn, Instagram, X, Reddit, TikTok, YouTube, and more, with automatic provider failover. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 3w | 1 |
 | [Automata](https://github.com/ju-li/automata-mcp) | Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP), limited per chat, table, folder and tool. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
+| [InkCardHQ](https://github.com/IRL-MCPs/ink-card-mcp) | Real pen-written cards and physical gift cards, mailed from our card desk Hosted at inkcardhq.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [SendRealInk](https://github.com/IRL-MCPs/send-real-ink-mcp) | Send real handwritten letters on heavy stationery with real pen ink and postage stamps Hosted at sendrealink.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [USPSProof](https://github.com/IRL-MCPs/usps-proof-mcp) | Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat Hosted at uspsproof.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### Commerce, Ads & Business
 
@@ -133,6 +144,11 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Coupang MCP](https://github.com/uju777/coupang-mcp) | Korean e-commerce (Coupang) product search with Rocket Delivery filtering. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 19 |
 | [Frihet](https://github.com/Frihet-io/frihet-mcp) | AI-native business management with 31 tools for invoicing, expenses, clients, products, quotes, and tax compliance (VeriFactu). Multi-currency, OCR, and Stripe Connect. Supports stdio and remote Streamable HTTP with OAuth 2.0. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 15 |
+| [FloristDrop](https://github.com/IRL-MCPs/florist-drop-mcp) | Same-day local flower delivery arranged directly with top-rated neighborhood florists Hosted at floristdrop.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [HumanSecretShop](https://github.com/IRL-MCPs/human-secret-shop-mcp) | Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding Hosted at humansecretshop.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [PostEscrow](https://github.com/IRL-MCPs/post-escrow-mcp) | Direct-publisher guest posts backed by 12-month live escrow Hosted at postescrow.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [PrintDropHQ](https://github.com/IRL-MCPs/print-drop-mcp) | Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets Hosted at printdrophq.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
+| [SubmitMyDir](https://github.com/IRL-MCPs/submit-my-dir-mcp) | Launch your product across 50+ startup & AI directories Hosted at submitmydir.com/mcp with OAuth 2.1. | 🌐 | 🟢 0d | 1 |
 
 ### AI, Agents & Memory
 
