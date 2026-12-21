@@ -102,6 +102,7 @@ Standout community servers by traction and activity.
 | [Arcmira: YouTube Transcript Search](https://github.com/arcmira/mcp) | Searches indexed YouTube transcripts for timestamped quotes, speaker appearances, sponsors, and recommendations. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 2d | 31 |
 | [You.com](https://github.com/youdotcom-oss/mcp) | Hosted web search MCP that works without an API key, about 100 searches a day. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 7d | 29 |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="18" alt="Rust" title="Rust"></picture> | 🟢 0d | 5 |
+| [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) ✅ | Free local GEO/SEO audits (16 AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) + optional SupaSEO Cloud 12-engine AI citation tracking. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16" alt="TypeScript"> | 🟢 | - |
 
 ### Productivity, Docs & Knowledge
 
