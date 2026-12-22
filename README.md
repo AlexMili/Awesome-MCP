@@ -17,7 +17,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Communication & Social](#communication--social) (9)
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
   - [AI, Agents & Memory](#ai-agents--memory) (13)
-  - [Media & 3D](#media--3d) (7)
+  - [Media & 3D](#media--3d) (8)
   - [Finance & Crypto](#finance--crypto) (5)
   - [Other](#other) (7)
 - [Clients](#clients)
@@ -164,6 +164,7 @@ Standout community servers by traction and activity.
 | [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) | Hosted first-party server that lets agents generate and edit video, images, and audio through Magic Hour's API. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 10 |
 | [YouTube Transcript](https://github.com/tubeagentkit/youtube-mcp) | Fetches YouTube transcripts, searches videos and channels, and lists channel uploads and playlists via the getyoutubetranscript.com API, as a local stdio server or a hosted endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 3d | 10 |
 | [SayIt API MCP](https://github.com/will7am88/sayitapi-mcp) | MCP server for SayIt API text to speech with 28 voices, MP3 and WAV generation, batch speech and character balance checks. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 1d | 0 |
+| [Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | Generates video from text or reference images through Ace Data Cloud and retrieves individual or batched task results. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 0 |
 
 ### Finance & Crypto
 
