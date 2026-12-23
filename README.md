@@ -228,6 +228,7 @@ Core SDKs maintained by the MCP organization.
 
 ## Tools
 
+- [Best MCP Servers](https://bestmcpservers.ai/) — Categorized directory of Model Context Protocol (MCP) servers, clients, and developer tools.
 Tooling that helps you **build, test, secure, deploy or manage** MCP servers.
 
 | Tool | Description | Lang | Activity | ⭐ |
