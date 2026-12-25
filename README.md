@@ -19,7 +19,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [AI, Agents & Memory](#ai-agents--memory) (13)
   - [Media & 3D](#media--3d) (8)
   - [Finance & Crypto](#finance--crypto) (5)
-  - [Other](#other) (7)
+  - [Other](#other) (8)
 - [Clients](#clients)
 - [SDKs](#sdks)
 - [Tools](#tools)
@@ -189,6 +189,7 @@ Standout community servers by traction and activity.
 | [SheetsData](https://github.com/octoco-ltd/sheetsdata-mcp) | Instant access to electronic component datasheets for AI agents — specs, pinouts, package info, absolute max ratings extracted from manufacturer PDFs on demand. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 14 |
 | [domain-mcp](https://github.com/joachimBrindeau/domain-mcp) | MCP server to search, register, and manage domains (availability, DNS, WHOIS) via Dynadot API. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 3mo | 13 |
 | [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp) | Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 1d | 10 |
+| [SportScore](https://github.com/Backspace-me/sportscore-mcp) | Free, no-API-key live scores, match details, lineups, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
 
 ## Clients
 
