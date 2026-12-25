@@ -18,7 +18,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
   - [AI, Agents & Memory](#ai-agents--memory) (13)
   - [Media & 3D](#media--3d) (8)
-  - [Finance & Crypto](#finance--crypto) (5)
+  - [Finance & Crypto](#finance--crypto) (6)
   - [Other](#other) (7)
 - [Clients](#clients)
 - [SDKs](#sdks)
@@ -177,6 +177,7 @@ Standout community servers by traction and activity.
 | [DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp) | On-chain DEX data from DexPaprika across 35 chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps. Runs locally over stdio or as a hosted Streamable HTTP endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 4d | 123 |
 | [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp) | Crypto market data from CoinPaprika: prices and tickers for 12,000+ coins, exchanges and markets, historical OHLCV, coin search and price conversion. Runs locally over stdio or as a hosted Streamable HTTP endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 7d | 30 |
 | [KovaTools Studio](https://github.com/hugo12358/kovatools-mcp-server) | Stateless zero-retention remote Streamable HTTP and stdio MCP server (12 tools, 11 keyless) for B2B invoice and VAT audits, EU VIES lookup, EN 16931 and XRechnung XML validation, Japan T-number check, ECB FX conversion, and contract redlining. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 7d | 1 |
+| [QuantumCrypto.dev PQC Tracker](https://github.com/quantumcrypto-dev/pqc-tracker-mcp) | Read-only hosted MCP server (9 tools, no API key) for post-quantum crypto readiness across 128 chains, 70 wallets, 27 proposals, 26 mainnet proofs, Bitcoin exposure, and 150 crypto TLS scans; hosted at quantumcrypto.dev/mcp. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
 
 ### Other
 
