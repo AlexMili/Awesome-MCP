@@ -136,6 +136,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Coupang MCP](https://github.com/uju777/coupang-mcp) | Korean e-commerce (Coupang) product search with Rocket Delivery filtering. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 19 |
 | [Frihet](https://github.com/Frihet-io/frihet-mcp) | AI-native business management with 31 tools for invoicing, expenses, clients, products, quotes, and tax compliance (VeriFactu). Multi-currency, OCR, and Stripe Connect. Supports stdio and remote Streamable HTTP with OAuth 2.0. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 15 |
+| [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) ✅ | Official remote MCP server (`https://connect-mcp.eventtia.com/mcp`, Streamable HTTP, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. | Remote | 🟢 | - |
 
 ### AI, Agents & Memory
 
@@ -252,4 +253,5 @@ Tooling that helps you **build, test, secure, deploy or manage** MCP servers.
 | [MCP Trust Kit](https://github.com/aak204/MCP-Trust-Kit) | Deterministic CI scanner and surface-risk scoring for MCP servers. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 21 |
 | [Sunglasses](https://github.com/sunglasses-dev/sunglasses) | Local scanner for AI agents that pins a SHA-256 of every MCP tool descriptor to flag changed tool descriptions, and checks text and files for prompt injection and credential leaks with 1,554 patterns. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 1d | 11 |
 | [mcpbr](https://github.com/greynewell/mcpbr) | Benchmark runner for evaluating MCP server performance and agentic capabilities. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 7mo | 11 |
+
 
