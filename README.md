@@ -15,7 +15,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Web, Search & Browser](#web-search--browser) (12)
   - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
   - [Communication & Social](#communication--social) (10)
-  - [Commerce, Ads & Business](#commerce-ads--business) (2)
+  - [Commerce, Ads & Business](#commerce-ads--business) (3)
   - [AI, Agents & Memory](#ai-agents--memory) (13)
   - [Media & 3D](#media--3d) (8)
   - [Finance & Crypto](#finance--crypto) (6)
