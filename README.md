@@ -190,6 +190,7 @@ Standout community servers by traction and activity.
 | [SheetsData](https://github.com/octoco-ltd/sheetsdata-mcp) | Instant access to electronic component datasheets for AI agents — specs, pinouts, package info, absolute max ratings extracted from manufacturer PDFs on demand. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 2d | 14 |
 | [domain-mcp](https://github.com/joachimBrindeau/domain-mcp) | MCP server to search, register, and manage domains (availability, DNS, WHOIS) via Dynadot API. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 3mo | 13 |
 | [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp) | Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 4d | 10 |
+| [ADA PDF MCP](https://github.com/ww1049282751/ada-pdf-mcp) | Zero-dependency local MCP server for ISO 14289-1 (PDF/UA) accessibility auditing, DOJ ADA Title II 3-bucket triage ($5–$25/page cost estimates), and single-column WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 0d | 0 |
 
 ## Clients
 
