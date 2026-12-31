@@ -12,14 +12,14 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Dev, Code & Git](#dev-code--git) (19)
   - [Databases & Data](#databases--data) (2)
   - [Cloud, DevOps & Monitoring](#cloud-devops--monitoring) (7)
-  - [Web, Search & Browser](#web-search--browser) (12)
-  - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
+  - [Web, Search & Browser](#web-search--browser) (13)
+  - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (7)
   - [Communication & Social](#communication--social) (10)
-  - [Commerce, Ads & Business](#commerce-ads--business) (2)
+  - [Commerce, Ads & Business](#commerce-ads--business) (3)
   - [AI, Agents & Memory](#ai-agents--memory) (13)
   - [Media & 3D](#media--3d) (9)
-  - [Finance & Crypto](#finance--crypto) (6)
-  - [Other](#other) (7)
+  - [Finance & Crypto](#finance--crypto) (7)
+  - [Other](#other) (8)
 - [Clients](#clients)
 - [SDKs](#sdks)
 - [Tools](#tools)
@@ -103,6 +103,7 @@ Standout community servers by traction and activity.
 | [Arcmira: YouTube Transcript Search](https://github.com/arcmira/mcp) | Searches indexed YouTube transcripts for timestamped quotes, speaker appearances, sponsors, and recommendations. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 5d | 31 |
 | [You.com](https://github.com/youdotcom-oss/mcp) | Hosted web search MCP that works without an API key, about 100 searches a day. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 5d | 29 |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="18" alt="Rust" title="Rust"></picture> | 🟢 0d | 8 |
+| [Aether Tech News](https://github.com/logunderscoren/apify-mcp-servers/tree/main/servers/tech-news-launches-mcp) | Finds and deduplicates technology news, new GitHub repositories and product launches. | — | 🟢 0d | 0 |
 
 ### Productivity, Docs & Knowledge
 
@@ -114,6 +115,7 @@ Standout community servers by traction and activity.
 | [anymd](https://github.com/SylphxAI/anymd) | Converts PDF, DOCX, PPTX, XLSX/CSV, EPUB, HTML/URLs, images and audio/video to clean Markdown for agents, with read, search and inspect tools; local, no API key. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="18" alt="Rust" title="Rust"></picture> | 🟢 0d | 1.1k |
 | [Taskade MCP](https://github.com/taskade/mcp) ✅ | Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted with OAuth sign-in, or local over stdio. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 3d | 177 |
 | [open-mcp-apps](https://github.com/2nd1st/open-mcp-apps) | MCP Apps engine where the AI builds interactive UI apps — todo boards, habit trackers, dashboards — that persist across conversations, backed by data collections. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 2mo | 40 |
+| [Aether Academic Research](https://github.com/logunderscoren/apify-mcp-servers/tree/main/servers/academic-biomed-mcp) | Searches academic and biomedical literature and checks citations across OpenAlex, PubMed and Crossref. | — | 🟢 0d | 0 |
 
 ### Communication & Social
 
@@ -136,6 +138,7 @@ Standout community servers by traction and activity.
 |---|---|---|:--:|--:|
 | [Coupang MCP](https://github.com/uju777/coupang-mcp) | Korean e-commerce (Coupang) product search with Rocket Delivery filtering. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟡 8mo | 19 |
 | [Frihet](https://github.com/Frihet-io/frihet-mcp) | AI-native business management with 31 tools for invoicing, expenses, clients, products, quotes, and tax compliance (VeriFactu). Multi-currency, OCR, and Stripe Connect. Supports stdio and remote Streamable HTTP with OAuth 2.0. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 15 |
+| [Aether Remote Jobs](https://github.com/logunderscoren/apify-mcp-servers/tree/main/servers/remote-ats-jobs-mcp) | Searches remote job feeds and employer hiring boards and removes duplicate listings. | — | 🟢 0d | 0 |
 
 ### AI, Agents & Memory
 
@@ -180,6 +183,7 @@ Standout community servers by traction and activity.
 | [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp) | Crypto market data from CoinPaprika: prices and tickers for 12,000+ coins, exchanges and markets, historical OHLCV, coin search and price conversion. Runs locally over stdio or as a hosted Streamable HTTP endpoint. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 6d | 30 |
 | [KovaTools Studio](https://github.com/hugo12358/kovatools-mcp-server) | Stateless zero-retention remote Streamable HTTP and stdio MCP server (12 tools, 11 keyless) for B2B invoice and VAT audits, EU VIES lookup, EN 16931 and XRechnung XML validation, Japan T-number check, ECB FX conversion, and contract redlining. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 2w | 1 |
 | [SODAX MCP](https://github.com/gosodax/sodax-mcp) | Live cross-network DeFi data from SODAX across 20+ networks: supported tokens, swap quotes, money market data, intent and transaction lookups, plus search over the SDK docs. Hosted Streamable HTTP endpoint, with swap tools when an API key is set. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
+| [Aether Prediction Markets](https://github.com/logunderscoren/apify-mcp-servers/tree/main/servers/prediction-markets-arb-mcp) | Compares prices and spreads across Kalshi, Polymarket, Manifold and Metaculus. | — | 🟢 0d | 0 |
 
 ### Other
 
@@ -192,6 +196,7 @@ Standout community servers by traction and activity.
 | [SheetsData](https://github.com/octoco-ltd/sheetsdata-mcp) | Instant access to electronic component datasheets for AI agents — specs, pinouts, package info, absolute max ratings extracted from manufacturer PDFs on demand. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 2d | 14 |
 | [domain-mcp](https://github.com/joachimBrindeau/domain-mcp) | MCP server to search, register, and manage domains (availability, DNS, WHOIS) via Dynadot API. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 3mo | 13 |
 | [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp) | Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 4d | 10 |
+| [Aether Live Sports](https://github.com/logunderscoren/apify-mcp-servers/tree/main/servers/all-sports-live-mcp) | Retrieves live scores, standings, injuries and Formula 1 telemetry. | — | 🟢 0d | 0 |
 
 ## Clients
 
