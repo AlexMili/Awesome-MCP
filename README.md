@@ -16,7 +16,7 @@ _Servers are grouped by what they do. Each row shows the real language, reposito
   - [Productivity, Docs & Knowledge](#productivity-docs--knowledge) (6)
   - [Communication & Social](#communication--social) (10)
   - [Commerce, Ads & Business](#commerce-ads--business) (2)
-  - [AI, Agents & Memory](#ai-agents--memory) (13)
+  - [AI, Agents & Memory](#ai-agents--memory) (14)
   - [Media & 3D](#media--3d) (12)
   - [Finance & Crypto](#finance--crypto) (6)
   - [Other](#other) (7)
@@ -154,6 +154,7 @@ Standout community servers by traction and activity.
 | [Selvedge](https://github.com/masondelan/selvedge) | Local stdio MCP server and CLI for saving coding decisions, reasons, and rejected approaches in SQLite and retrieving them across sessions. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" alt="Python" title="Python"> | 🟢 0d | 30 |
 | [WritBase](https://github.com/Writbase/writbase) | MCP-native task management for AI agent fleets with multi-agent permissions, delegation safety, and full provenance. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟡 9mo | 12 |
 | [Model Salt](https://github.com/modelsalt/model-salt) | Adds outside randomness to creative requests, so one prompt gives a different answer each time it runs. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" alt="JavaScript" title="JavaScript"> | 🟢 4w | 10 |
+| [Neolit World](https://github.com/ambayme-a11y/neolit-world-mcp) | Zero-auth, read-only hosted Streamable HTTP MCP server (`https://neolit.ai/world/mcp`) with 10 tools for searching proof-ranked builders, supervised AI agents, open freelance tenders, and 58 free AI courses, plus portable handoff shortlists. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" alt="TypeScript" title="TypeScript"> | 🟢 0d | 0 |
 
 ### Media & 3D
 
